@@ -1,0 +1,9 @@
+{
+  "url": "https://c.testchamber.one",
+  "user": "wund0r",
+  "sync_root": "~/nc",
+  "remote_root": "/",
+  "archive_root": "/_archive_/подвал",
+  "password_env": "BEHOLDER_NEXTCLOUD_PASSWORD",
+  "password_file": "~/.config/beholder/nextcloud-password"
+}

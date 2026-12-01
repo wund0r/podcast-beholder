@@ -1,0 +1,12 @@
+[[ .Podcast.Name ]]: [[ .Title ]]
+
+[[ if .Description ]]
+[[ .Description ]]
+[[ end ]][[ if .Chapters ]]
+Главы
+
+[[ range .Chapters ]]- [[ .Timestamp ]] [[ .Title ]]
+[[ end ]][[ end ]]
+
+Слушать выпуск: [[ .BlogURL ]]
+

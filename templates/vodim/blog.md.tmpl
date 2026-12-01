@@ -1,0 +1,23 @@
++++
+author = [[ toml .Author ]]
+date = [[ .Date ]]
+title = [[ toml .Title ]]
+summary = [[ toml .Summary ]]
+pod_episode = [[ toml .EpisodeValue ]]
+[[ if .Season ]]pod_season = [[ .Season ]]
+[[ end ]]pod_file_bytes = [[ .AudioBytes ]]
+tags = [[ toml .Tags ]]
+[[ if .Slug ]]slug = [[ toml .Slug ]]
+[[ end ]][[ if .URL ]]url = [[ toml .URL ]]
+[[ end ]]+++
+[[ if .Description ]]
+[[ .Description ]]
+[[ end ]][[ if .Chapters ]]
+Главы:
+
+[[ range .Chapters ]]- [[ .Timestamp ]] [[ .Title ]]
+[[ end ]][[ end ]]
+---
+
+{{% pod_vodim_footer %}}
+
